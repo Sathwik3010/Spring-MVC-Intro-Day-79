@@ -1,0 +1,84 @@
+Spring MVC(Model View Controller)
+==========
+this module is used to develop J2EE Applications.
+
+Spring MVC follows MVC Design Patterns.
+
+FrontController Is responsible for managing the web applications in Spring MVC.
+Dispatcher Servlet.
+
+Web Based MVC
+=============
+Model: data to be presented to the client.
+
+view: presentation to the client.
+
+controller: a class which encapsulate the model which is to be presented to the client view.
+
+pojo based web development framework.
+
+
+In Spring MVC there is an Architecture
+--------------------------------------
+the client will give the incoming request to the front controller then 
+the front controller will delegate the request to the controller  then
+the controller will Handle request and create the model then
+the model will delegate rendering of response to the Front controller then
+from the model the render of response will go to View template then
+from the view template it return control to Front controller then
+at last from Front Controller it returns Response.
+
+Key Points on Spring MVC
+========================
+Spring MVC Framework
+--------------------
+A Java-based framework used for building web applications.
+Follows the Model-View-Controller (MVC) design pattern.
+Built on top of the Spring Core Framework, hence supports IoC and DI.
+
+
+DispatcherServlet (Front Controller)
+------------------------------------
+Acts as the entry point for all web requests.
+Maps requests to appropriate controllers, models, and views.
+Configured in web.xml (legacy) or via annotations in modern Spring.
+
+
+Components of MVC in Spring
+---------------------------
+Model → Holds application data (POJOs, collections, DB objects).
+View → Displays data in a specific format (commonly JSP, JSTL, Thymeleaf).
+Controller → Handles requests and business logic. Uses @Controller annotation.
+
+
+Workflow
+--------
+Request → DispatcherServlet → Controller → Service/DAO → Model → ViewResolver → JSP/HTML.
+Ensures separation of concerns and loose coupling.
+
+
+Features
+--------
+Flexible view resolution (JSP, Thymeleaf, FreeMarker, etc.).
+Supports RESTful APIs.
+Integration with Spring Security, Hibernate, JPA.
+Form handling and validation (@Valid, BindingResult).
+Exception handling via @ControllerAdvice.
+
+
+Advantages
+----------
+Clear separation of concerns (Model, View, Controller).
+Easy integration with other Spring modules.
+Annotations reduce XML configuration.
+Testability and maintainability.
+
+
+Project SetUp
+=============
+so first go to eclipse and create a maven project then click on next
+select catalog as All Catalog , give filter as co.ntier 
+give artifact Id: springmvc-01
+after creating the project go to pom.xml
+inside the properties 
+set the java.version to 1.8 from 1.6 and update the springmvc project
